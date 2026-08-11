@@ -1,0 +1,18 @@
+@import "tailwindcss";
+
+html,
+body,
+#root {
+  min-height: 100vh;
+}
+
+body {
+  margin: 0;
+  background:
+    radial-gradient(circle at top left, #3b0764, transparent 40%),
+    radial-gradient(circle at bottom right, #083344, transparent 40%),
+    #020617;
+
+  color: white;
+  overflow-x: hidden;
+}
